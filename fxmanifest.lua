@@ -5,7 +5,7 @@ lua54 'yes'
 name 'pigeon-no-pistol-whip'
 author 'Pigeon Studios'
 description 'Stops players hitting people with the gun in their hand, by blocking melee attacks while they hold one.'
-version '0.1.0'
+version '1.0.0'
 repository 'https://github.com/pigeon-studios-uk/pigeon-no-pistol-whip'
 
 -- Pigeon Studios version registry entry, read by server/version_check.lua.
